@@ -12,13 +12,13 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    slug: 'afstudeeropdracht',
-    title: 'Afstudeeropdracht bij Nedbase',
-    short: 'Een gedeelde component library die 45 tot 55% tijd bespaart bij het bouwen van interfaces.',
+    slug: 'lunchcrew',
+    title: 'Lunchcrew',
+    short: 'Interne webapp voor de Nedbase Lunchcrew: rooster, recepten en inspiratie.',
     year: 2026,
-    image: 'assets/afstuderen-components.svg',
-    categories: ['Development', 'UX/UI'],
-    tags: ['Angular', 'Storybook', 'Design systems'],
+    image: 'assets/lunchcrew.png',
+    categories: ['Development'],
+    tags: ['Angular', 'Firebase', 'Vitest'],
   },
   {
     slug: 'cardcase',
@@ -39,13 +39,13 @@ export const PROJECTS: Project[] = [
     tags: ['Angular', 'Tailwind', 'TMDB API'],
   },
   {
-    slug: 'lunchcrew',
-    title: 'Lunchcrew',
-    short: 'Interne webapp voor de Nedbase Lunchcrew: rooster, recepten en inspiratie.',
+    slug: 'afstudeeropdracht',
+    title: 'Afstudeeropdracht bij Nedbase',
+    short: 'Een gedeelde component library die 45 tot 55% tijd bespaart bij het bouwen van interfaces.',
     year: 2026,
-    image: 'assets/lunchcrew.png',
-    categories: ['Development'],
-    tags: ['Angular', 'Firebase', 'Vitest'],
+    image: 'assets/afstuderen-components.svg',
+    categories: ['Development', 'UX/UI'],
+    tags: ['Angular', 'Storybook', 'Design systems'],
   },
   {
     slug: 'ek-zeilen',
