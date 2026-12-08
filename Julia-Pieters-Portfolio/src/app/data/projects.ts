@@ -14,7 +14,7 @@ export const PROJECTS: Project[] = [
   {
     slug: 'afstudeeropdracht',
     title: 'Afstudeeropdracht bij Nedbase',
-    short: 'Een gedeelde component library die het bouwen van interfaces tot 55% sneller maakt.',
+    short: 'Een gedeelde component library die 45 tot 55% tijd bespaart bij het bouwen van interfaces.',
     year: 2026,
     categories: ['Development', 'UX/UI'],
     tags: ['Angular', 'Storybook', 'Design systems'],
