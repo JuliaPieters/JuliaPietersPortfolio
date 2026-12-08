@@ -7,30 +7,76 @@
     <a href="https://film-maatjes-web.vercel.app" target="_blank" rel="noopener" class="btn btn-primary live-link">Bekijk de live site <span class="arrow">↗</span></a>
 
     <p>
-      FilmMaatjes is een sociaal filmplatform dat ik als hobbyproject heb gebouwd: films ontdekken, beoordelen en watchlists delen met vrienden.
+      FilmMaatjes is een sociaal filmplatform voor iedereen die net als ik graag films kijkt met vrienden. Je ontdekt films, houdt bij wat je nog wilt zien, en kiest samen wat je gaat kijken, zonder eindeloos te twijfelen.
     </p>
 
-    <h2>Het idee</h2>
+    <h2>Hoe het begon</h2>
     <p>
-      "Wat gaan we kijken?" is vaak de moeilijkste vraag van de avond. FilmMaatjes maakt het makkelijker om samen een film te kiezen, en om te zien wat je vrienden kijken en goed vinden.
+      Ik kijk heel graag films met mijn vrienden. Maar eerlijk is eerlijk: we waren vaak langer bezig met een film uitkiezen dan met de film zelf kijken. Iedereen scrollt door een andere app, niemand weet wat de ander al gezien heeft, en voor je het weet is het al laat.
+    </p>
+    <p>
+      Daaruit ontstond het idee voor een simpele film-chooser: één knop die voor ons beslist. Tijdens het bouwen kwamen er steeds meer ideeën bij, en zo is die kleine picker uitgegroeid tot FilmMaatjes: een complete app om samen films te ontdekken, bij te houden en te kiezen.
     </p>
 
     <h2>Wat de app kan</h2>
-    <ul class="worm-list">
-      <li><strong>Films ontdekken en beoordelen</strong>, met filmdata uit de TMDB API.</li>
-      <li><strong>Watchlists</strong> maken en delen met vrienden.</li>
-      <li><strong>Film Roulette</strong>: laat het lot beslissen wat jullie kijken.</li>
-      <li><strong>Film Matcher</strong>: vind een film die bij iedereen past.</li>
-      <li><strong>Aanbevelingen</strong> op basis van je favoriete genres en wat vrienden kijken.</li>
-    </ul>
+    <div class="feature-grid">
+      <div class="feature">
+        <span class="feature-icon">🎰</span>
+        <h3>Film Roulette</h3>
+        <p>Geen idee wat je wilt kijken? Eén druk op de knop en de app haalt de watchlists van je maatjes op, schudt de filmbak en laat het lot beslissen.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">🤝</span>
+        <h3>Film Matcher</h3>
+        <p>Kies met wie je vanavond kijkt, en de app legt jullie smaak naast elkaar. Je krijgt een lijst matches, van beste match tot verrassende wildcard.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">📋</span>
+        <h3>Watchlists</h3>
+        <p>Alles wat je nog wilt zien netjes op een rij, voor jezelf of samen met vrienden in een gedeelde lijst.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">⭐</span>
+        <h3>Beoordelen & reviews</h3>
+        <p>Geef films sterren en schrijf een review, zodat je vrienden zien wat jij ervan vond.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">👯</span>
+        <h3>Vrienden</h3>
+        <p>Zoek je maatjes op naam, deel je smaak en zie wat zij kijken en goed vinden.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">✨</span>
+        <h3>Aanbevelingen</h3>
+        <p>Films speciaal voor jou uitgekozen, op basis van je favoriete genres en wat je vrienden kijken.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">🔎</span>
+        <h3>Films ontdekken</h3>
+        <p>Zoek een specifieke film of laat je verrassen door categorieën en wat er nu populair is, met filmdata uit TMDB.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">📱</span>
+        <h3>Gemaakt voor mobiel</h3>
+        <p>Op je telefoon voelt FilmMaatjes als een echte app, met een tabbalk onderin en installeerbaar op je beginscherm.</p>
+      </div>
+    </div>
+
+    <h2>Huisstijl</h2>
+    <p>
+      Ik heb FilmMaatjes ook een eigen, speelse huisstijl gegeven, met een eigen logo, kleuren en een mascotte: Klappie, die voor je op zoek gaat naar de perfecte film.
+    </p>
+    <img src="assets/filmmaatjes-huisstijl.png" alt="Huisstijl van FilmMaatjes">
 
     <h2>Techniek</h2>
     <p>
-      Gebouwd met Angular (standalone components en signals), Angular Material, Tailwind en Firebase. Pagina's praten nooit rechtstreeks met Firebase of TMDB, maar altijd via services, zodat de code overzichtelijk blijft. Op mobiel heeft de app een eigen tabbalk onderin.
+      Gebouwd met Angular (standalone components en signals), Angular Material, Tailwind en Firebase voor accounts en data. De filmdata komt uit de TMDB API. Pagina's praten nooit rechtstreeks met Firebase of TMDB, maar altijd via services, zodat de code overzichtelijk en goed uitbreidbaar blijft.
     </p>
+
     <div class="skills-grid">
       <span class="skill-badge">Angular</span>
       <span class="skill-badge">Tailwind</span>
+      <span class="skill-badge">Angular Material</span>
       <span class="skill-badge">Firebase</span>
       <span class="skill-badge">TMDB API</span>
     </div>

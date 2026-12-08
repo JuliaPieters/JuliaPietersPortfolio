@@ -7,32 +7,72 @@
     <a href="https://card-case.vercel.app" target="_blank" rel="noopener" class="btn btn-primary live-link">Bekijk de live site <span class="arrow">↗</span></a>
 
     <p>
-      CardCase is een eigen hobbyproject: een app om je verzameling trading cards bij te houden, binders te plannen en te decoreren, en kaarten te scannen. De app werkt in de browser en als installeerbare PWA, ook offline.
+      CardCase is mijn eigen app om een verzameling trading cards bij te houden, binders te plannen en te decoreren en kaarten te scannen. Eén app voor alle soorten kaarten.
     </p>
 
-    <h2>Het idee</h2>
+    <h2>Hoe het begon</h2>
     <p>
-      Als verzamelaar wil je precies weten wat je hebt, wat het waard is en hoe je binder eruit komt te zien. CardCase brengt dat samen in één app. Het begon met Pokémon en groeit uit naar meerdere trading card games, elk met een eigen afdeling en een eigen sfeer.
+      Ik verzamel als hobby Pokémon-kaarten, en ook andere soorten trading cards. Om mijn verzameling bij te houden gebruikte ik verschillende apps, waarvan een deel betaald, en elke app deed maar een stukje van wat ik wilde.
+    </p>
+    <p>
+      Op een gegeven moment dacht ik: dit kan ik zelf. Dus ben ik mijn eigen app gaan bouwen, precies zoals ik hem als verzamelaar wil hebben, en voor alle soorten kaarten in één. Het begon met Pokémon; inmiddels groeit CardCase uit naar meerdere trading card games, elk met een eigen afdeling en een eigen sfeer.
     </p>
 
     <h2>Wat de app kan</h2>
-    <ul class="worm-list">
-      <li><strong>Kaarten scannen</strong> met de camera: OCR leest naam en nummer, en een plaatjesvergelijking kiest de juiste print.</li>
-      <li><strong>Zoeken</strong> in een catalogus van zo'n 60.000 kaarten in vier talen.</li>
-      <li><strong>Binders plannen en decoreren</strong> met slepen, achtergronden en stickers, en ze op ware grootte printen.</li>
-      <li><strong>Collectiewaarde</strong> volgen met Cardmarket-prijzen en grafieken.</li>
-      <li><strong>Vrienden</strong> toevoegen en binders delen via een link.</li>
-    </ul>
+    <div class="feature-grid">
+      <div class="feature">
+        <span class="feature-icon">📷</span>
+        <h3>Kaart scannen</h3>
+        <p>Houd een kaart voor je camera: de app leest naam en verzamelnummer (OCR). Is het nummer onleesbaar, dan kiest een plaatjesvergelijking de juiste print. Werkt ook in het Japans en Chinees.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">📖</span>
+        <h3>Binderpagina scannen</h3>
+        <p>Fotografeer een hele binderpagina en de app vergelijkt die met je plan: wat ontbreekt er, wat zit op de verkeerde plek?</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">🔎</span>
+        <h3>Zoeken</h3>
+        <p>Doorzoek een catalogus van zo'n 60.000 kaarten op naam, set, zeldzaamheid en taal.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">💶</span>
+        <h3>Collectiewaarde</h3>
+        <p>Zie wat je verzameling waard is, met Cardmarket-prijzen, prijsverloop en een waardegrafiek per week, maand of jaar.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">🗂️</span>
+        <h3>Binders plannen</h3>
+        <p>Setbinders, themabinders, ruilbinders, of slimme binders zoals "alle versies van één Pokémon". In formaten van 4 tot 16 pockets.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">🎨</span>
+        <h3>Decoreren & printen</h3>
+        <p>Versier je binder met eigen afbeeldingen, achtergronden en stickers, blader erdoor met een pagina-omslag en print pagina's op ware grootte voor je echte binder.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">👯</span>
+        <h3>Vrienden & delen</h3>
+        <p>Voeg vrienden toe zodat ze je collectie zien, of deel een binder openbaar via een link.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">📱</span>
+        <h3>Overal en offline</h3>
+        <p>Installeerbaar als app, werkt offline, met donkere modus. Zonder account gebruik je de app als gast.</p>
+      </div>
+    </div>
 
     <h2>Techniek</h2>
     <p>
-      Gebouwd met Angular en Firebase (Auth en Firestore), met een service worker voor offline gebruik. Wie niet inlogt, gebruikt de app als gast en de gegevens blijven in de browser.
+      Gebouwd met Angular en Firebase (Auth en Firestore) voor accounts en synchronisatie. Het scannen werkt met OCR (tesseract.js) en perceptual hashing om kaarten te herkennen. Prijzen komen van Cardmarket via TCGdex. Alles per spel (config, catalogus, scanner) zit in een eigen afdeling, zodat er makkelijk nieuwe games bij kunnen.
     </p>
+
     <div class="skills-grid">
       <span class="skill-badge">Angular</span>
       <span class="skill-badge">Firebase</span>
       <span class="skill-badge">PWA</span>
       <span class="skill-badge">OCR</span>
+      <span class="skill-badge">Perceptual hashing</span>
     </div>
   </div>
 </div>

@@ -187,6 +187,28 @@ body {
     border-radius: var(--radius-lg);
   }
 
+  .feature-grid {
+    grid-column: wide;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.25rem;
+    margin: 1rem 0 1.5rem;
+  }
+
+  .feature {
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    transition: transform 0.4s var(--ease-out), box-shadow 0.4s, background 0.4s;
+
+    &:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); background: var(--color-primary); }
+    h3 { font-size: 1.2rem; margin: 0.75rem 0 0.4rem; }
+    p { font-size: 1rem; line-height: 1.6; margin: 0; }
+  }
+
+  .feature-icon { font-size: 2rem; }
+
   .live-link { justify-self: start; margin-bottom: 2rem; }
 
   .ots-comparison img, .kc-characters img { margin: 0; }

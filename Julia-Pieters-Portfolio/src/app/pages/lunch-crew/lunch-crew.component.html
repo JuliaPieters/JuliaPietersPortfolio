@@ -4,33 +4,69 @@
   <div class="project-detail-card">
     <img src="assets/lunchcrew.png" alt="Lunchcrew">
 
+
     <p>
-      Lunchcrew is een interne webapp voor de Lunchcrew van Nedbase: wie kookt er woensdag om 12:30? De app is alleen intern beschikbaar, daarom laat ik hier screenshots zien.
+      Lunchcrew is een interne webapp voor de Lunchcrew van Nedbase. De app is alleen intern beschikbaar, daarom laat ik hier beelden zien in plaats van een link.
     </p>
 
-    <h2>Het idee</h2>
+    <h2>Hoe het begon</h2>
     <p>
-      Elke woensdag kookt er iemand voor de rest van de crew. Bijhouden wie er aan de beurt is, wat er gekookt wordt en hoeveel je moet inkopen, ging tot nu toe los van elkaar. Lunchcrew brengt dat samen op één plek.
+      Binnen Nedbase maken we met een vast clubje collega's elke week samen lunch: elke woensdag om 12:30 kookt er iemand voor de rest. Superleuk, maar wie is er eigenlijk aan de beurt? Wat hebben we al gegeten? En waar stond dat recept ook alweer?
+    </p>
+    <p>
+      Daarom heb ik Lunchcrew gebouwd: één plek waar je bijhoudt wie er aan de beurt is, welke recepten al voorbij zijn gekomen, recepten met elkaar deelt en inspiratie opdoet voor de volgende keer.
     </p>
 
     <h2>Wat de app kan</h2>
-    <ul class="worm-list">
-      <li><strong>Rooster</strong>: een automatische rotatie voor acht weken vooruit, met overslaan en ruilen.</li>
-      <li><strong>Receptenbank</strong> met porties die je kunt schalen naar het aantal eters.</li>
-      <li><strong>Inspiratie</strong> uit TheMealDB, ingedeeld in lunch en borrel.</li>
-      <li><strong>Borrelhulp</strong>: een pagina voor de borrelhost.</li>
-      <li>Licht en donker thema, en installeerbaar als app.</li>
-    </ul>
+    <div class="feature-grid">
+      <div class="feature">
+        <span class="feature-icon">🏠</span>
+        <h3>Dashboard</h3>
+        <p>Meteen zien wat er op de planning staat: wie kookt er deze week, wat staat er op het menu en hoe lang is het nog tot de lunch.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">📅</span>
+        <h3>Rooster</h3>
+        <p>Iedereen kookt om de beurt. De app genereert het rooster voor de komende acht weken; je kunt een week overslaan of ruilen met een collega.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">📚</span>
+        <h3>Receptenbank</h3>
+        <p>Alles wat we ooit kookten, met onze eigen lunchrecepten en borrelhapjes. Zoek en filter op titel, tag of maker.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">⚖️</span>
+        <h3>Porties schalen</h3>
+        <p>Hoeveelheden schalen automatisch mee met het aantal eters, inclusief nette breuken (¼, ½, ¾) en omrekenen van g naar kg.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">💡</span>
+        <h3>Inspiratie</h3>
+        <p>Nieuwe gerechten ontdekken die de crew nog nooit maakte, uit TheMealDB en Spoonacular en automatisch vertaald naar het Nederlands.</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">🥂</span>
+        <h3>Borrelhulp</h3>
+        <p>Een hulp voor wie de hapjes maakt voor de maandelijkse Nedbase-borrel: wat staat er op tafel en hoeveel moet je maken?</p>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">🌙</span>
+        <h3>Licht & donker</h3>
+        <p>Een eigen thema met design tokens voor licht en donker, en installeerbaar als app op je telefoon.</p>
+      </div>
+    </div>
 
     <h2>Techniek</h2>
     <p>
-      Gebouwd met Angular en Firebase, met eigen UI-componenten en design tokens voor licht en donker. De logica voor de rotatie en het schalen van porties is los opgezet en getest met Vitest. Een service worker zorgt dat recepten en foto's ook offline beschikbaar zijn.
+      Gebouwd met Angular en Firebase, met eigen UI-componenten en design tokens. De logica voor het rooster en het schalen van porties staat los van de interface en is getest met Vitest. Een service worker zorgt dat recepten, foto's en inspiratie ook offline beschikbaar zijn.
     </p>
+
     <div class="skills-grid">
       <span class="skill-badge">Angular</span>
       <span class="skill-badge">Firebase</span>
       <span class="skill-badge">Vitest</span>
       <span class="skill-badge">PWA</span>
+      <span class="skill-badge">TheMealDB API</span>
     </div>
   </div>
 </div>
