@@ -23,14 +23,17 @@
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
 
 body {
   margin: 0;
   padding: 0;
   background-color: var(--color-bg);
   color: var(--color-text);
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 ::selection { background: var(--color-accent); color: #fff; }
@@ -208,6 +211,19 @@ body {
   }
 
   .feature-icon { font-size: 2rem; }
+
+  @media (max-width: 560px) {
+    .feature {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      column-gap: 0.9rem;
+      padding: 1.1rem 1.25rem;
+
+      h3 { margin: 0.2rem 0 0.3rem; font-size: 1.1rem; }
+      p { grid-column: 1 / -1; font-size: 0.95rem; }
+    }
+    .feature-icon { font-size: 1.6rem; }
+  }
 
   .screens {
     grid-column: wide;

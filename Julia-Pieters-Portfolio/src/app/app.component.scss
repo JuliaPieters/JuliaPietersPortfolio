@@ -146,6 +146,8 @@
 }
 
 @media (max-width: 560px) {
-  .navbar { padding-left: 16px; }
-  .nav-link { padding: 8px 10px; font-size: 0.9rem; }
+  .navbar { padding: 8px 8px 8px 16px; }
+  .nav-brand { font-size: 1.15rem; }
+  .nav-links { gap: 0; }
+  .nav-link { padding: 7px 10px; font-size: 0.85rem; white-space: nowrap; }
 }

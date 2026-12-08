@@ -199,7 +199,12 @@ h1 {
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; text-align: left; padding-top: 2rem; }
   .hero-visual { order: -1; }
-  .cards, .featured { grid-template-columns: 1fr; }
   .s1 { left: -4%; }
   .s2 { right: -4%; }
+  // Keep the rotating role on its own line so the layout doesn't jump
+  .rotator { display: block; }
+}
+
+@media (max-width: 600px) {
+  .cards, .featured { grid-template-columns: 1fr; }
 }
