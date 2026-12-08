@@ -11,6 +11,22 @@
 
 <main>
   <router-outlet></router-outlet>
+
+  @if (nextProject(); as next) {
+    <section class="next-project">
+      <a routerLink="/projects" class="back-link">← Alle projecten</a>
+      <a [routerLink]="'/' + next.slug" class="next-card">
+        <div>
+          <span class="eyebrow">Volgende project</span>
+          <h2>{{ next.title }}</h2>
+          <span class="next-arrow">→</span>
+        </div>
+        @if (next.image) {
+          <img [src]="next.image" [alt]="next.title">
+        }
+      </a>
+    </section>
+  }
 </main>
 
 <footer class="footer">
