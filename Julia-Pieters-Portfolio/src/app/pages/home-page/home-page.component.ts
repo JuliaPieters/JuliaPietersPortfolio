@@ -11,7 +11,7 @@ import { PROJECTS } from '../../data/projects';
   styleUrl: './home-page.component.scss'
 })
 export class HomePageComponent implements OnDestroy {
-  roles = ['front-end developer', 'UX/UI designer', 'video editor', 'bijna afgestudeerd 🎓'];
+  roles = ['front-end developer', 'UX/UI designer', 'video editor', 'web developer bij Nedbase'];
   roleIndex = signal(0);
   private timer = setInterval(() => this.roleIndex.update(i => (i + 1) % this.roles.length), 2400);
 
