@@ -179,6 +179,8 @@ body {
     border-radius: var(--radius-lg);
   }
 
+  .live-link { justify-self: start; margin-bottom: 2rem; }
+
   .ots-comparison img, .kc-characters img { margin: 0; }
   .kc-characters img { box-shadow: none; }
 }
