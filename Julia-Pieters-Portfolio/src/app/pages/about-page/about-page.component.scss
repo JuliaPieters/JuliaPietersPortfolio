@@ -45,7 +45,7 @@
   padding: 0;
   margin: 3rem 0 0;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   gap: 1.5rem;
   border-top: 3px solid var(--color-primary);
 
@@ -72,7 +72,7 @@
 
 .year { font-size: 2rem; font-weight: 800; color: var(--color-navy); }
 
-@media (max-width: 800px) {
+@media (max-width: 1000px) {
   .intro { grid-template-columns: 1fr; gap: 3rem; }
   .photo { max-width: 360px; }
   .timeline {
