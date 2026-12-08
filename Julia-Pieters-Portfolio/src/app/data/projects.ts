@@ -14,10 +14,10 @@ export const PROJECTS: Project[] = [
   {
     slug: 'afstudeeropdracht',
     title: 'Afstudeeropdracht bij Nedbase',
-    short: 'Hoe zet je herbruikbare UI-componenten slim in binnen een gedeelde codebase?',
+    short: 'Een gedeelde component library die het bouwen van interfaces tot 55% sneller maakt.',
     year: 2026,
     categories: ['Development', 'UX/UI'],
-    tags: ['Design systems', 'Front-end architectuur', 'Onderzoek'],
+    tags: ['Angular', 'Storybook', 'Design systems'],
   },
   {
     slug: 'ek-zeilen',
