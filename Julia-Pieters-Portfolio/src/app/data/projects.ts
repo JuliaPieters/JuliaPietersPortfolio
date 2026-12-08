@@ -97,7 +97,7 @@ export const PROJECTS: Project[] = [
     title: 'Scholengroep de Pontes',
     short: 'Een administratieplatform voor docenten en leerlingen informatica.',
     year: 2023,
-    image: 'assets/1631362549919.jpeg',
+    image: 'assets/pontes-website.png',
     categories: ['Development'],
     tags: ['PHP', 'SQL', 'Microsoft SSO'],
   },
