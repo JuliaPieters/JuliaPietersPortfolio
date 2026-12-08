@@ -1,69 +1,35 @@
 <div class="projects-page">
-  <h1 class="page-title">Mijn Projecten</h1>
+  <header reveal>
+    <span class="eyebrow">{{ projects.length }} projecten · 2023 – nu</span>
+    <h1 class="section-title">Dingen die ik<br>heb gemaakt</h1>
+  </header>
+
+  <div class="filters" reveal [revealDelay]="100">
+    @for (f of filters; track f) {
+      <button class="chip" [class.active]="active() === f" (click)="active.set(f)">{{ f }}</button>
+    }
+  </div>
 
   <div class="projects-grid">
-    <div class="project-card" (click)="openProject('afstudeeropdracht')">
-      <div class="project-image-placeholder">Afstudeeropdracht</div>
-      <div class="project-info">
-        <h2>Afstudeeropdracht bij Nedbase Digital Agency</h2>
-        <span class="project-year">2026</span>
-      </div>
-    </div>
-
-    <div class="project-card" (click)="openProject('ek-zeilen')">
-      <img src="assets/ekzeilen.png" alt="Microsite EK Zeilen">
-      <div class="project-info">
-        <h2>Micro website voor het EK zeilen</h2>
-        <span class="project-year">2025</span>
-      </div>
-    </div>
-
-    <div class="project-card" (click)="openProject('ots-website')">
-      <img src="assets/otswebsite.png" alt="OTS Website voor Nedbase">
-      <div class="project-info">
-        <h2>OTS-website voor Nedbase</h2>
-        <span class="project-year">2025</span>
-      </div>
-    </div>
-
-    <div class="project-card" (click)="openProject('minor-IUXD')">
-      <img src="assets/worm.jpg" alt="Minor Interface & UX Design">
-      <div class="project-info">
-        <h2>Minor Interface & UX Design</h2>
-        <span class="project-year">2025</span>
-      </div>
-    </div>
-
-    <div class="project-card" (click)="openProject('rijkswaterstaat')">
-      <img src="assets/krammersluis.jpg" alt="Rijkswaterstaat Krammersluizen">
-      <div class="project-info">
-        <h2>Rijkswaterstaat, Krammersluizen</h2>
-        <span class="project-year">2024</span>
-      </div>
-    </div>
-
-    <div class="project-card" (click)="openProject('anxiety-ally')">
-      <img src="assets/anxietyally.png" alt="AnxietyAlly app">
-      <div class="project-info">
-        <h2>AnxietyAlly</h2>
-        <span class="project-year">2024</span>
-      </div>
-    </div>
-
-    <div class="project-card" (click)="openProject('pontes')">
-      <img src="assets/1631362549919.jpeg" alt="Scholengroep de Pontes">
-      <div class="project-info">
-        <h2>Scholengroep de Pontes</h2>
-        <span class="project-year">2023</span>
-      </div>
-    </div>
-
-    <div class="project-card" (click)="openProject('kees-closed')">
-      <img src="assets/keesclosed.jpg" alt="Kees Closed computerspel">
-      <div class="project-info">
-        <h2>Kees Closed</h2>
-        <span class="project-year">2023</span>
-      </div>
-    </div>
+    @for (p of visible(); track p.slug; let i = $index) {
+      <a class="project-card" [routerLink]="'/' + p.slug" [style.--i]="i">
+        <div class="project-img">
+          @if (p.image) {
+            <img [src]="p.image" [alt]="p.title" loading="lazy">
+          } @else {
+            <div class="placeholder">Afstuderen<br>{{ p.year }}</div>
+          }
+          <span class="view">Bekijk →</span>
+        </div>
+        <div class="project-info">
+          <span class="project-year">{{ p.year }}</span>
+          <h2>{{ p.title }}</h2>
+          <p>{{ p.short }}</p>
+          <div class="tags">
+            @for (t of p.tags; track t) { <span>{{ t }}</span> }
+          </div>
+        </div>
+      </a>
+    }
   </div>
 </div>

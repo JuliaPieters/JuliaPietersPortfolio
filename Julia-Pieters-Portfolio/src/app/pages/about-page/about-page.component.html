@@ -1,19 +1,27 @@
 <div class="about-page">
-  <div class="about-container">
-    <h1 class="about-title">Over Mij</h1>
-
-    <div class="about-layout">
-      <img src="assets/IMG_2486.jpg" alt="Portret van Julia Pieters" class="portret-image">
-
-      <div class="about-content">
-        <p>Hallo! Ik ben Julia Pieters, een junior developer die op dit moment bezig is met afstuderen. Ik houd ervan om te experimenteren met nieuwe technologieën en ben altijd op zoek naar manieren om mijn vaardigheden te verbeteren.</p>
-        <p>Ik haal veel plezier uit front-end development, UX/UI design en video editing – drie gebieden waarin ik me graag blijf ontwikkelen.</p>
-
-        <div class="contact-section">
-          <h2 class="contact-title">Neem Contact Op</h2>
-          <p>Heb je vragen? Stuur me een e-mail op <a href="mailto:juliapieters2005&#64;gmail.com" class="contact-link">juliapieters2005&#64;gmail.com</a>.</p>
-        </div>
-      </div>
+  <section class="intro">
+    <div class="photo" reveal>
+      <img src="assets/IMG_2486.jpg" alt="Portret van Julia Pieters">
     </div>
-  </div>
+    <div reveal [revealDelay]="120">
+      <span class="eyebrow">Over mij</span>
+      <h1 class="section-title">Nieuwsgierig, creatief<br>en altijd aan het leren</h1>
+      <p>Hoi! Ik ben Julia, junior developer en op dit moment bezig met afstuderen bij Nedbase Digital Agency. Ik experimenteer graag met nieuwe technologieën en ben altijd op zoek naar manieren om beter te worden in wat ik doe.</p>
+      <p>Mijn hart ligt bij <strong>front-end development</strong>, <strong>UX/UI design</strong> en <strong>video editing</strong>: drie werelden waarin techniek en creativiteit samenkomen.</p>
+      <a href="mailto:juliapieters2005&#64;gmail.com" class="btn btn-primary">Stuur me een mailtje <span class="arrow">→</span></a>
+    </div>
+  </section>
+
+  <section class="journey">
+    <h2 class="section-title" reveal>Mijn route tot nu toe</h2>
+    <ol class="timeline">
+      @for (step of timeline; track step.title; let i = $index) {
+        <li reveal [revealDelay]="i * 80">
+          <span class="year">{{ step.year }}</span>
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.text }}</p>
+        </li>
+      }
+    </ol>
+  </section>
 </div>

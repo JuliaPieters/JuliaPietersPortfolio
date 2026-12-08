@@ -1,0 +1,85 @@
+export type ProjectCategory = 'Development' | 'UX/UI' | 'Data';
+
+export interface Project {
+  slug: string;
+  title: string;
+  short: string;
+  year: number;
+  image?: string;
+  categories: ProjectCategory[];
+  tags: string[];
+}
+
+export const PROJECTS: Project[] = [
+  {
+    slug: 'afstudeeropdracht',
+    title: 'Afstudeeropdracht bij Nedbase',
+    short: 'Hoe zet je herbruikbare UI-componenten slim in binnen een gedeelde codebase?',
+    year: 2026,
+    categories: ['Development', 'UX/UI'],
+    tags: ['Design systems', 'Front-end architectuur', 'Onderzoek'],
+  },
+  {
+    slug: 'ek-zeilen',
+    title: 'Microsite EK Zeilen',
+    short: 'Een micro website voor het Europees Kampioenschap zeilen.',
+    year: 2025,
+    image: 'assets/ekzeilen.png',
+    categories: ['Development', 'UX/UI'],
+    tags: ['Web', 'Design'],
+  },
+  {
+    slug: 'ots-website',
+    title: 'OTS-website voor Nedbase',
+    short: 'Een vernieuwde website: van oud ontwerp naar een frisse nieuwe versie.',
+    year: 2025,
+    image: 'assets/otswebsite.png',
+    categories: ['Development'],
+    tags: ['Web', 'Redesign'],
+  },
+  {
+    slug: 'minor-IUXD',
+    title: 'Minor Interface & UX Design',
+    short: 'Een maquette met interactieve interface voor WORM Rotterdam.',
+    year: 2025,
+    image: 'assets/worm.jpg',
+    categories: ['UX/UI'],
+    tags: ['Prototyping', 'Branding', 'Designsprint'],
+  },
+  {
+    slug: 'rijkswaterstaat',
+    title: 'Rijkswaterstaat, Krammersluizen',
+    short: 'Storingen voorspellen aan de hand van energieverbruik.',
+    year: 2024,
+    image: 'assets/krammersluis.jpg',
+    categories: ['Data'],
+    tags: ['Data science', 'CRISP-DM', 'Random forest'],
+  },
+  {
+    slug: 'anxiety-ally',
+    title: 'AnxietyAlly',
+    short: 'Een webapp die je bewust maakt van mogelijke anxiety-klachten.',
+    year: 2024,
+    image: 'assets/anxietyally.png',
+    categories: ['Development', 'UX/UI'],
+    tags: ['Webapp', 'Quiz'],
+  },
+  {
+    slug: 'pontes',
+    title: 'Scholengroep de Pontes',
+    short: 'Een administratieplatform voor docenten en leerlingen informatica.',
+    year: 2023,
+    image: 'assets/1631362549919.jpeg',
+    categories: ['Development'],
+    tags: ['PHP', 'SQL', 'Microsoft SSO'],
+  },
+  {
+    slug: 'kees-closed',
+    title: 'Kees Closed',
+    short: 'Een computerspel, met eigen personages en levels.',
+    year: 2023,
+    image: 'assets/keesclosed.jpg',
+    categories: ['Development'],
+    tags: ['Game', 'Pixel art'],
+  },
+];
