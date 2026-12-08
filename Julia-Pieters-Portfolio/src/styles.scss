@@ -209,6 +209,18 @@ body {
 
   .feature-icon { font-size: 2rem; }
 
+  .screens {
+    grid-column: wide;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr));
+    gap: 2rem;
+    margin: 1rem 0 1.5rem;
+
+    figure { margin: 0; }
+    img { margin: 0 0 0.75rem; width: 100%; }
+    figcaption { font-size: 0.95rem; color: var(--color-text-muted); text-align: center; }
+  }
+
   .live-link { justify-self: start; margin-bottom: 2rem; }
 
   .ots-comparison img, .kc-characters img { margin: 0; }
